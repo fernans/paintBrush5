@@ -1,0 +1,71 @@
+<config>
+
+	<general flipH="false" flipV="false" >
+		<clear icon="data/icono_clear_all.png" x="0.945" y="0.045" scale="0.5" tecla="C" menu="true" />
+		<save icon="data/icono_guardar.png" x="10.075" y="0.94" scale="0.5" url="capture" filename="Tu_Caricatura_" tecla="V" />
+		<gray icon="data/icono_color_BW.png" x="10.125" y="0.045" scale="0.5" time="2" tecla="�" />
+		<print icon="data/icono_printer.png" x="10.165" y="0.045" scale="0.5" tecla="�" />
+		
+		<email icon="data/icono_mail.png" x="0.045" y="0.045" scale="0.5" tecla="M" save="true" >
+            	<-account server="XXX-XXX-XXX" user="XXX-XXX-XXX" pass="XXX-XXX-XXX" /> <!-- private domain, private email, password -->
+				<-account server="none.none.com" user="none@none.com" pass="none" />
+				<account server="XXX-XXX-XXX" user="XXX-XXX-XXX" pass="XXX-XXX-XXX" /> <!-- private domain, private email, password -->
+            	<content from="XXX-XXX-XXX" subject="Tu
+				 Caricatura Afterwork by Heineken" body="body.txt" attach="TuCaricatura" /> <!-- private email -->
+        </email>
+		
+		<borde icon="data/icono_stroke.png" tick="data/tick.png" x="10.085" y="0.045" scale="0.5" alpha="0.8" size="2" r="0" g="0" b="0" tecla="B" />
+		<gotas icon="data/icono_drops.png" tick="data/tick.png" x="10.125" y="0.045" scale="0.5" spacing="200" size="0.1" vel="0.4" largo="80" spacingVar="0.9" sizeVar="0.4" velVar="3" largoVar="0.9" tecla="N" />
+	
+
+	</general>
+
+	<-murales icon="data/icono_zoom_out.png" x="0.175" y="10.94" scale="0.5" scaleMin="0.3" scaleMax="0.5" time="2" tecla="-">
+		<mask icon="data/icono_colores.png" x="0.21" y="10.1" scale="0.5" tecla="L" />
+		<next icon="data/icono_cambiar_fondo.png" x="0.13" y="10.1" scale="0.5" tecla="." />
+		<prev icon="data/icono_cambiar_fondo.png" x="0.17" y="10.1" scale="0.5" tecla="," />
+		<mural url="data/conectados_01.jpg" />
+	</-murales>
+
+	<fondos>
+
+		<menu ancho="3" alto="1" fondo="data/fondo4.jpg" top="240" bottom="0" left="0" right="0" centerlast="true" icon="data/icono_home.png" x="0.035" y="10.94" scale="0.5"/>
+
+		<next icon="data/icono_cambiar_fondo.png" x="10.165" y="0.045" scale="0.5" tecla="X" />
+		<prev icon="data/icono_cambiar_fondo_2.png" x="10.20" y="0.045" scale="0.5" tecla="Z" />
+		<fondo url="data/fondo_blanco.jpg" stencil="data/Car_1.png" menu="data/gftcar-1.jpg"/>
+		<fondo url="data/fondo_blanco.jpg" />
+		
+	</fondos>
+
+	<pinceles spacing="0.05" size="1" icon="data/over_colores_y_gomas.png" scale="0.5" >
+		<pincel url="data/pincel_duro_16x16.png" icon="data/icono_pen.png" x="0.090" y="0.045" scale="0.5" tecla="q" spacing="0.2" size="0.2" />
+		<pincel url="data/pincel_duro_32x32.png" icon="data/icono_spray_small.png" x="0.135" y="0.045" scale="0.5" tecla="q" size="1" enabled="true"/>
+		<pincel url="data/pincel_duro_32x32.png" icon="data/icono_spray_grande.png" x="0.180" y="0.045" scale="0.5" tecla="w" size="3"/>
+		<pincel url="data/pincel_bisel.png" icon="data/icono_bisel.png" x="0.225" y="0.045" scale="0.5" tecla="e" spacing="0.04" size="1.3" />
+		<pincel url="data/pincel_brocha.png" icon="data/icono_brocha.png" x="0.270" y="0.045" scale="0.5" tecla="r" />
+		<pincel url="data/pincel_duro_32x32.png" icon="data/icono_eraser_big.png" x="0.315" y="0.045" scale="0.5" goma="true" tecla="y" size="4"/>
+				
+	</pinceles>
+
+	<colores icon="data/tick.png" scale="0.5" >
+		
+		<color icon="data/icono_color_negro.png" x="0.360" y="0.045" scale="0.5" r="0" g="0" b="0" tint="false" tecla="1" enabled="true"  />
+		<color icon="data/icono_colores.png" x="0.405" y="0.045" scale="0.5" r="1" g="1" b="1" tint="true" tecla="2" />
+		<color icon="data/icono_colores.png" x="0.450"  y="0.045" scale="0.5" r="0.89" g="0.64" b="0.474" tint="true" tecla="#" />
+		<color icon="data/icono_colores.png" x="0.495" y="0.045" scale="0.5" r="0.501" g="0.282" b="0.231" tint="true" tecla="@" />
+		<color icon="data/icono_colores.png" x="0.540"  y="0.045" scale="0.5" r="0.619" g="0.619" b="0.619" tint="true" tecla="3" />
+		<color icon="data/icono_colores.png" x="0.585" y="0.045" scale="0.5" r="1" g="0.56" b="0" tint="true" tecla="5" />
+		<color icon="data/icono_colores.png" x="0.630" y="0.045" scale="0.5" r="0.81" g="0.32" b="0.77" tint="true" tecla="6" />
+		<color icon="data/icono_colores.png" x="0.675" y="0.045" scale="0.5" r="0.43" g="0.81" b="0.32" tint="true" tecla="7" />
+		<color icon="data/icono_colores.png" x="0.720"  y="0.045" scale="0.5" r="0.32" g="0.67" b="0.81" tint="true" tecla="8" />
+		<color icon="data/icono_colores.png" x="0.765" y="0.045" scale="0.5" r="0.32" g="0.33" b="0.81" tint="true" tecla="9" />
+		<color icon="data/icono_colores.png" x="0.810" y="0.045" scale="0.5" r="0.886" g="0.031" b="0.086" tint="true" tecla="0" />
+		<color icon="data/icono_colores.png" x="0.855" y="0.045" scale="0.5" r="0" g="0.388" b="0.176" tint="true" tecla="'" />
+		<color icon="data/icono_colores.png" x="0.900" y="0.045" scale="0.5" r="0.90" g="0.952" b="0.082" tint="true" tecla="�" />
+	</colores>
+
+	<adornos>	
+		<adorno url="data/pincel_small_8x8.png" x="10.5" y="10.5" scale="0"/>  
+	</adornos>
+</config>

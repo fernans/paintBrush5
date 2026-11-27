@@ -1,0 +1,57 @@
+﻿package  {
+	
+	import flash.display.MovieClip;
+	import flash.display.Loader;
+	import flash.display.LoaderInfo;
+	import flash.events.Event;
+	import flash.net.URLRequest;
+	import flash.display.Bitmap;
+	import flash.events.MouseEvent;
+	import flash.events.IOErrorEvent;
+	
+	public class boton extends MovieClip {
+		
+		public var loader:Loader;
+		public var accion:Function;
+		
+		public function boton() {
+			// constructor code
+			loader=new Loader();
+			loader.contentLoaderInfo.addEventListener(Event.COMPLETE, redraw);
+			loader.contentLoaderInfo.addEventListener(IOErrorEvent.IO_ERROR, error);
+
+			this.addChild(loader);
+			this.addEventListener(MouseEvent.MOUSE_UP, stopDrawing );
+		}
+		public function stopDrawing(e:Event) {
+			var p:PaintBrush=(parent.parent as PaintBrush);
+			if (p!=null) p.drawing=false;
+		}
+		public function setAction(evento:String, funcion:Function) {
+			accion=funcion;
+			addEventListener(evento,funcion);
+		}
+		public function callAction() {
+			accion.call(this,null);
+		}
+		
+		public function setIcon(url:String=null) {
+			if (url!=null)	loader.load(new URLRequest(url));
+		}
+		
+		public function error(e:IOErrorEvent=null) {
+			var p:PaintBrush = (parent.parent as PaintBrush);
+			if (p!=null && p.showError) {
+				p.showAlert(e.text);
+			}
+		}
+		
+		public function redraw(e:Event) {
+			(loader.content as Bitmap).smoothing=true;
+			loader.x=-loader.width/2;
+			loader.y=-loader.height/2;
+		}
+		
+	}
+	
+}
